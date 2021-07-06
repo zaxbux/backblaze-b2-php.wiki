@@ -828,6 +828,10 @@
 	</tbody>
 </table>
 
+## **HTTP 429** (Too Many Requests)
+
+> B2 may limit API requests on a per-account basis.
+
 ## **HTTP 500** (Internal Server Error)
 
 > An unexpected error has occurred.
